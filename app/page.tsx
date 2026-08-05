@@ -7,35 +7,35 @@ type Language = "zh" | "en";
 const products = [
   {
     id: "01",
-    name: { zh: "弧光斜肩套装", en: "Arc Set" },
-    pieces: { zh: "斜肩内衣式上衣 · 轻柔微喇裤", en: "Asymmetric bra top · Ease flare" },
+    name: { zh: "吻线斜肩背心", en: "Kissline Asym Tank" },
+    pieces: { zh: "内置胸垫 · 双肩带斜线 · 弧形收腰", en: "Built-in bra · Double diagonal strap · Curved waist" },
     color: { zh: "燕麦奶油", en: "Oat Cream" },
-    price: "¥399—459",
-    position: "16% center",
+    price: "¥229",
+    image: "/product-kissline-tank.png",
   },
   {
     id: "02",
-    name: { zh: "轨迹交叉背套装", en: "Orbit Set" },
-    pieces: { zh: "交叉背支撑上衣 · 防走光花瓣裙裤", en: "Cross-back top · Petal skort" },
-    color: { zh: "烟雾丁香", en: "Smoke Lilac" },
-    price: "¥359—419",
-    position: "41% center",
+    name: { zh: "云弧微喇裤", en: "CloudArc Micro-Flare" },
+    pieces: { zh: "无前裆线 · 高腰弧线 · 新月脚口", en: "Clean front · Sculpted high waist · Crescent hem" },
+    color: { zh: "柔雾白", en: "Soft Mist" },
+    price: "¥299",
+    image: "/product-cloudarc-pant.png",
   },
   {
     id: "03",
-    name: { zh: "柔光挂脖套装", en: "Halo Set" },
-    pieces: { zh: "可调节挂脖上衣 · 柔软七分裤", en: "Adjustable halter top · Soft capri" },
-    color: { zh: "深可可", en: "Deep Cacao" },
-    price: "¥369—429",
-    position: "64% center",
+    name: { zh: "花瓣环绕裙裤", en: "Petal Loop Skort" },
+    pieces: { zh: "双层花瓣弧线 · 隐形安全裤 · V形后腰", en: "Double petal wrap · Hidden shorts · V-back waist" },
+    color: { zh: "燕麦灰", en: "Oat Ash" },
+    price: "¥269",
+    image: "/product-petal-loop-skort.png",
   },
   {
     id: "04",
-    name: { zh: "晨雾叠穿套装", en: "Daybreak Set" },
-    pieces: { zh: "轻薄裹身罩衫 · 垂感阔腿裤", en: "Wrap layer · Drift pant" },
-    color: { zh: "晨雾蓝", en: "Morning Blue" },
-    price: "¥429—499",
-    position: "90% center",
+    name: { zh: "舒弧七分裤", en: "EasyCurve Capri" },
+    pieces: { zh: "无前裆线 · 弧形侧片 · 新月开衩", en: "Clean front · Curved side panel · Crescent split" },
+    color: { zh: "云灰", en: "Cloud Grey" },
+    price: "¥239",
+    image: "/product-easycurve-capri.png",
   },
 ];
 
@@ -236,8 +236,7 @@ export default function Home() {
               <article className="product-card" key={product.id}>
                 <div className="product-image">
                   <img
-                    src="/aarkissu-soft-motion-01.png"
-                    style={{ objectPosition: product.position }}
+                    src={product.image}
                     alt={`${product.name[lang]} — ${product.color[lang]}`}
                   />
                   <span className="product-number">{product.id}</span>
