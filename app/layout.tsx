@@ -9,21 +9,21 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     metadataBase: new URL(`${protocol}://${host}`),
-    title: "AARKISSU — A kiss to yourself",
-    description: "给自己一个吻。柔软如吻，鲜明如你。女生设计感轻运动服，为行动而生，也为漂亮地生活。",
+    title: "AARKISSU — 悦己，自有姿态",
+    description: "AARKISSU 女性轻运动时装。柔软如吻，鲜明如你。为行动而生，也为漂亮地生活。Founded by Emma.",
     openGraph: {
-      title: "AARKISSU — A kiss to yourself",
-      description: "给自己一个吻。柔软如吻，鲜明如你。",
+      title: "AARKISSU — 悦己，自有姿态",
+      description: "女性轻运动时装，为行动而生，也为漂亮地生活。Founded by Emma.",
       type: "website",
       locale: "zh_CN",
       alternateLocale: "en_US",
-      images: [{ url: "/og.png", width: 1732, height: 907, alt: "AARKISSU — A kiss to yourself" }],
+      images: [{ url: "/og-v2.png", width: 1732, height: 907, alt: "AARKISSU — 悦己，自有姿态" }],
     },
     twitter: {
       card: "summary_large_image",
       title: "AARKISSU — A kiss to yourself",
       description: "Soft like a kiss. Bold like you.",
-      images: ["/og.png"],
+      images: ["/og-v2.png"],
     },
   };
 }
