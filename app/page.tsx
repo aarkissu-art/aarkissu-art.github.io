@@ -44,14 +44,14 @@ const copy = {
     announcement: "SOFT MOTION 01 · 首发候选款开放共创",
     nav: ["品牌故事", "候选款", "穿着哲学"],
     cta: "加入首批体验",
-    eyebrow: "A KISS TO YOURSELF / 给自己一个吻",
-    heroA: "柔软如吻，",
-    heroB: "鲜明如你。",
-    intro: "不为取悦谁，只为穿成自己喜欢的样子。为行动而生，也为漂亮地生活。",
+    eyebrow: "FEMININE MOVEMENTWEAR / 女生设计感轻运动服",
+    heroA: "A kiss to yourself.",
+    heroB: "给自己一个吻。",
+    intro: "柔软如吻，鲜明如你。不为取悦谁，只为穿成自己喜欢的样子。为行动而生，也为漂亮地生活。",
     primary: "看看首发候选",
     secondary: "认识 AARKISSU",
-    imageNote: "SOFT MOTION 01 / 四款首发提案",
-    imageCaption: "不是要把你塑造成别人，\n而是让你自在地成为自己。",
+    imageNote: "A KISS TO YOURSELF / CAMPAIGN 01",
+    imageCaption: "为行动而生，\n也为漂亮地生活。",
     ticker: ["SOFT SUPPORT 柔软支撑", "STUDIO TO STREET 练完直接出门", "FEMININE, NOT FRAGILE 女性化，不脆弱", "DESIGNED AROUND REAL BODIES 为真实身体而设计"],
     philosophyKicker: "AARKISSU 穿着哲学 · SOFT LIKE A KISS. BOLD LIKE YOU.",
     philosophyTitle: "比瑜伽服更像时装，\n比日常女装更舒服。",
@@ -91,14 +91,14 @@ const copy = {
     announcement: "SOFT MOTION 01 · VOTE FOR OUR FIRST EDITION",
     nav: ["About", "Candidates", "How we design"],
     cta: "Join first wear",
-    eyebrow: "A KISS TO YOURSELF / A LITTLE NOTE OF AFFECTION",
-    heroA: "Soft like a kiss.",
-    heroB: "Bold like you.",
+    eyebrow: "FEMININE MOVEMENTWEAR / MADE FOR LIFE IN MOTION",
+    heroA: "A kiss to yourself.",
+    heroB: "Soft like a kiss. Bold like you.",
     intro: "Not to please anyone else, but to dress in a way that feels like you. Made to move, styled to live.",
     primary: "Meet the candidates",
     secondary: "Why AARKISSU",
-    imageNote: "SOFT MOTION 01 / FOUR FIRST-EDITION IDEAS",
-    imageCaption: "Not to shape you into someone else,\nbut to let you feel like yourself.",
+    imageNote: "A KISS TO YOURSELF / CAMPAIGN 01",
+    imageCaption: "Made to move,\nstyled to live.",
     ticker: ["SOFT SUPPORT", "STUDIO TO STREET", "FEMININE, NOT FRAGILE", "DESIGNED AROUND REAL BODIES"],
     philosophyKicker: "THE AARKISSU IDEA · SOFT LIKE A KISS. BOLD LIKE YOU.",
     philosophyTitle: "More fashion than activewear.\nMore comfortable than everyday clothes.",
@@ -181,6 +181,7 @@ export default function Home() {
       <section className="hero" id="top">
         <div className="hero-copy">
           <p className="eyebrow">{t.eyebrow}</p>
+          <div className="hero-brand">AARKISSU</div>
           <h1><span>{t.heroA}</span><em>{t.heroB}</em></h1>
           <p className="hero-intro">{t.intro}</p>
           <div className="hero-actions">
@@ -189,7 +190,7 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-visual">
-          <img src="/aarkissu-soft-motion-01.png" alt={lang === "zh" ? "四位女生穿着 AARKISSU 首发候选轻运动套装" : "Four women wearing AARKISSU first-edition movementwear candidates"} />
+          <img src="/hero-a-kiss.png" alt={lang === "zh" ? "AARKISSU 女生穿着象牙白斜肩上衣与花瓣裙裤" : "A woman wearing an ivory AARKISSU asymmetric top and petal skort"} />
           <div className="image-note">{t.imageNote}</div>
           <p className="image-caption">{t.imageCaption}</p>
           <span className="hero-stamp">01<br /><small>FIRST<br />MOTION</small></span>
